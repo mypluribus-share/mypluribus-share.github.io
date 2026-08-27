@@ -1,0 +1,19 @@
+permalink: /:year/:month/:day/:title.html
+highlighter: rouge
+
+defaults:
+  -
+    scope:
+      path: ""
+    values:
+      entity: MyPluribus Share
+      site_author: MyPluribus Share
+      site_description: Selective Source Sharing
+      title: MyPluribus Share
+      subtitle: Selective Source Sharing
+      quip: Carts and horses, neatly aligned
+      logo_url: https://avatars.githubusercontent.com/u/321540126
+      style_css: /www/css/www.css
+      site_js: /www/js/dashboard.js
+      branding_ico: /www/img/branding/brand.ico
+      g_analytics_id: G-0RL8K2E6RR
